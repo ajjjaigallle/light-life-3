@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+Sitemap: https://lighter-dex-app-mm.vercel.app/sitemap.xml
